@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.chat {
+  width: 360px;
+  height: 520px;
+  background: #020617;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat__header {
+  background: #1e293b;
+  padding: 15px;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+
+.chat__messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.message {
+  background: #2563eb;
+  color: white;
+  padding: 12px 12px 12px 8px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  min-width: 100px;
+  max-width: 70%;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  position: relative;
+}
+
+.message p {
+  margin: 4px 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.span {
+  font-size: 12px;
+  position: absolute;
+  top: 2px;
+  left: 6px;
+  font-weight: bold;
+  margin-right: 5px;
+  color: #000000;
+}
+
+.time {
+  font-size: 12px;
+  position: absolute;
+  bottom: 2px;
+  right: 6px;
+  font-weight: bold;
+  margin-right: 5px;
+  color: #000000;
+}
+
+.chat__input {
+  display: flex;
+  padding: 10px;
+  background: #1e293b;
+}
+
+.chat__input input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+.chat__input button {
+  margin-left: 8px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
+
+.register {
+  width: auto;
+  height: auto;
+  background: #020617;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin: 10px;
+  padding: 30px;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+
+.register-title{
+    padding: 10px;
+    color: #3b82f6;
+    text-align: center;
+    font-weight: bold;
+}
+
+.register-form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+#name,
+#email,
+#password{
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #3b82f6;
+  color: white;
+  outline: none;
+  cursor: pointer;
+}
+
+#name::placeholder,
+#email::placeholder,
+#password::placeholder{
+  color: white;
+}
+
+.register-button{
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
